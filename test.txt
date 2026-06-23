@@ -1,0 +1,19 @@
+Speaker A (Customer): Hi, thanks for taking my call. Look, I'm calling because I received my April invoice today, and there's a charge for $149.00 labeled "Premium Analytics Tier Add-on". The problem is, I specifically requested my account manager, Sarah, to cancel this subscription tier back on March 12th during our quarterly review. She confirmed via email that it would be removed before the next billing cycle. Now I'm sitting here looking at an incorrect charge, and it's putting my department over budget for the month.
+
+Speaker B (Agent): Hello, thank you for reaching out, and I apologize for the frustration this billing discrepancy has caused. Let me pull up your account profile using your phone number... Okay, I see your account here for Enterprise Solutions Inc. Let me check the interaction history from March. Ah, I see the notes from Sarah on March 12th regarding the downgrading of your analytics suite, but it appears the operational ticket to our billing department was never processed, so the system generated the charge automatically. 
+
+Speaker A (Customer): Right, well, it's a mistake on your end. We need this credited back immediately. Our accounting team locks the monthly reconciliation by Friday, so I need a formal credit note or refund receipt before then. If this isn't resolved, I'm going to have a hard time justifying our platform renewal next quarter. This is the second time a manual contract adjustment has been dropped by your team.
+
+Speaker B (Agent): I completely understand the urgency, especially with your reconciliation deadline on Friday and this being a repeat issue. I want to assure you we will get this sorted out. Because the amount exceeds my standard $50.00 instant-credit authorization limit, I cannot issue the refund directly on this call. However, I am logging an expedited escalation ticket right now to our Finance Operations group. I am marking it as an "Account At Risk" priority due to the contract renewal context. 
+
+Speaker A (Customer): Okay, what are the concrete next steps then? I can't just wait around indefinitely.
+
+Speaker B (Agent): Of course. Here is exactly what will happen next: First, I have already attached Sarah’s March 12th email confirmation to internal ticket #FIN-88291. Second, I am sending this directly to the Finance Manager for manual override. You will receive an automated email notification with the ticket number within 5 minutes. I will also personally monitor this ticket and email you a direct confirmation as soon as the $149.00 credit note is issued. You will definitely have that documentation well before your Friday deadline.
+
+Speaker A (Customer): Fine. Please make sure Sarah is looped in as well so she knows her account handles are falling through the cracks. 
+
+Speaker B (Agent): Absolutely, I have CC'd Sarah and her regional director on the internal file to ensure this process failure is reviewed. Is there anything else I can assist you with today?
+
+Speaker A (Customer): No, that's it for now. Just get me that credit note. Thanks.
+
+Speaker B (Agent): Understood. Thank you for your patience, and have a good day.
